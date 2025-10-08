@@ -1,0 +1,74 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+:root {
+    --primary-color: #18445f;
+    --text-color: white;
+    --font: 'Montserrat';
+}
+
+.nav {
+    background-color: var(--primary-color);
+    height: 100px;
+    align-content: center;
+    border-bottom: 1px solid black;
+    box-shadow: 1px;;
+}
+
+.nav-container {
+    margin: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.nav a {
+     color: var(--text-color); 
+     font-family: var(--font);
+     font-weight: bold;
+     text-decoration: none;
+     align-content: center;
+}
+
+.navi {
+    display: flex;
+    gap: 30px;
+}
+
+.navi a {
+    text-decoration: none;
+    align-content: center;
+    color: var(--text-color);
+    font-family: var(--font);
+    font-size: 1.3rem;
+}
+
+.navi a:hover{  
+    color: var(--primary-color);
+    background-color: var(--text-color);
+    transition-duration: .5s; 
+    padding: 10px 20px;
+}
+
+.donate {
+    background-color: var(--text-color);
+    color: var(--primary-color);
+    padding: 15px 30px;
+    border-radius: 7px;
+    border: 1px solid var(--primary-color);
+    font-size: 1rem;
+}
+
+.donate:hover {
+    background-color: #091822;
+    transition-duration: .5s;
+}
+
+.hero-section {
+    height: 100vh;
+    width: 100%;
+    background: url('images/water.jpg') no-repeat center / cover; 
+}
+
+
